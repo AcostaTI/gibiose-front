@@ -1,0 +1,9 @@
+<section [ngClass]="quadrinho().editora.id">
+    <div class="quadrinho">
+        <img [src]="quadrinho().imagem" alt="{{ quadrinho().titulo }}" class="imagem">
+        <h2 class="titulo">{{ quadrinho().titulo }}</h2>
+    </div>
+    <button class="favorito-btn" (click)="alternarFavorito()">
+        <span>{{ quadrinho().favorito ? '\u2764' : '\u2661' }}</span>
+    </button>
+</section>

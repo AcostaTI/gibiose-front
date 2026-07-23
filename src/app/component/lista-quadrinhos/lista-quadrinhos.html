@@ -1,0 +1,8 @@
+<section>
+    <h2 class="texto-titulo">Meus Quadrinhos</h2>
+    <span class="linha-destaque linha-destaque--grande"></span>
+</section>
+
+@for(editora of editoras; track editora) {
+    <app-editora [editora]="editora"></app-editora>
+}

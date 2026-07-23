@@ -1,0 +1,20 @@
+<section class="editoras" [ngClass]="editora().id">
+    <h3 class="texto-h3-prata">
+        {{ editora().value }}
+    </h3>
+    <span class="linha-destaque linha-destaque--pequena" 
+    [ngClass]="editora().id">
+    </span>\
+    @if(editora().quadrinhos.length == 0) {
+        <div class="texto-sem-livros">
+            <img src="sem-livros.png" alt="Nenhum quadrinho cadastrado">
+            <p class="sem-livros">Nenhum quadrinho cadastrado</p>
+        </div>
+    }
+    <div class="quadrinhos-editora">
+        @for(quadrinho of editora().quadrinhos; track quadrinho) {
+            <app-quadrinho [quadrinho]="quadrinho"></app-quadrinho>
+        }
+    </div>
+</section>
+

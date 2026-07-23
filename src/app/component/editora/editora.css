@@ -1,0 +1,93 @@
+.editoras {  
+  display: flex;
+  flex-direction: column;
+  padding: 48px 160px;
+}
+
+.quadrinhos-editora {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content:center;
+}
+
+.linha-destaque--pequena {
+  width: 32px;
+}
+
+.texto-h3-prata {
+  font-family: var(--font-prata);
+  font-size: 28px;
+  font-weight: var(--font-weight-normal);
+  line-height: 38px;
+  text-align: center;
+}
+
+.sem-livros img {
+  width: 150px;
+  margin-top: 8px;
+  opacity: 0.8;
+}
+
+.texto-sem-livros {
+  text-align: center;
+  margin-top: 16px;
+  color: #3b3b3b;
+  font-size: 20px;
+}
+
+.dc {
+  background-color: #E8FFFF;
+}
+
+.editoras .dc {
+  border-bottom: 4px solid #82CFFA;
+}
+
+.marvel {
+  background-color: #E9FFE3;
+}
+
+.editoras .marvel {
+  border-bottom: 4px solid #A6D157;
+}
+
+.vertigo {
+  background-color: #FFE3E3;
+}
+
+.editoras .vertigo {
+  border-bottom: 4px solid #E06B69;
+}
+
+.dark-horse {
+  background-color: #FFF0FA;
+}
+
+.editoras .dark-horse {
+  border-bottom: 4px solid #DB6EBF;
+}
+
+.image {
+  background-color: #FFF1E4;
+}
+
+.editoras .image {
+  border-bottom: 4px solid #FF8A29;
+}
+
+.jbc {
+  background-color: #e3c7ee;
+}
+
+.editoras .jbc {
+  border-bottom: 4px solid #7050a3;
+}
+
+.mauricio-sousa {
+  background-color: #f1e7c0;
+}
+
+.editoras .mauricio-sousa {
+  border-bottom: 4px solid #dbc161;
+}
